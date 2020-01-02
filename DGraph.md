@@ -1,4 +1,5 @@
-This class create graph with Nodes hash table and Edges hash table.
+This class create graph with Nodes hash table and Edges hash table.          
+
 **This class include the methods (the relevant):**
 * Constractors
 * getNode
