@@ -10,7 +10,7 @@ Graph algorithms - isconnected, shortest path distance, shortest path, tsp
 
 
 * **paint** - paint the graph
-http://www.up2me.co.il/imgs/35309215.png
+![](http://www.up2me.co.il/imgs/35309215.png)
 
 Vertexs (and id) -  black color 
 Edges (and weight) - red color
@@ -18,7 +18,7 @@ Direction - yelow color next to destination
 
 * **actionPerformed** (by side bar)
 save graph
-http://www.up2me.co.il/imgs/86896748.png
+![](http://www.up2me.co.il/imgs/86896748.png)
 
 init (load) graph
-http://www.up2me.co.il/imgs/1617177.png
+![](http://www.up2me.co.il/imgs/1617177.png)
