@@ -10,4 +10,4 @@ This project was written by  Rosenfeld Meir. This project is exercise 2 in objec
 * GuiGraph
 
 **Example of graph and its drawing**
-![](file:///C:/Users/%D7%9E%D7%90%D7%99%D7%A8%20%D7%A8%D7%95%D7%96%D7%A0%D7%A4%D7%9C%D7%93/Desktop/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9Cwiki/%D7%92%D7%A8%D7%A3%20%D7%9B%D7%9C%D7%9C%D7%99.png)
+<a href="http://www.up2me.co.il/v.php?file=4574571.png"><img src="http://www.up2me.co.il/thumbs/4574571.png" alt="Up2Me העלאת תמונות"  border="0" /></a>
