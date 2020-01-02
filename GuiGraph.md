@@ -32,7 +32,26 @@ Direction - yelow color next to destination
 
 ![](http://www.up2me.co.il/imgs/1617177.png)
 
-**is connected - **
+**is connected - return false or true window **
+
+![](http://www.up2me.co.il/imgs/33616042.png)
+
+**shortest path distance:**
+
+enter source point (1 for example):
+
+![](http://www.up2me.co.il/imgs/71725043.png)
+
+enter destination point (5 for example):
+
+![](http://www.up2me.co.il/imgs/29098843.png)
+
+answer:
+
+![](http://www.up2me.co.il/imgs/66896380.png)
+
+
+
 
 
 
