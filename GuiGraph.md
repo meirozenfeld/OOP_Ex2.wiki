@@ -22,19 +22,24 @@ Edges (and weight) - red color
 
 Direction - yelow color next to destination
 
+
 * **actionPerformed** (by side bar)
+
 
 **save graph:**
 
 ![](http://www.up2me.co.il/imgs/86896748.png)
 
+
 **init (load) graph:**
 
 ![](http://www.up2me.co.il/imgs/1617177.png)
 
-**is connected - return false or true window **
+
+**is connected - return false or true window**
 
 ![](http://www.up2me.co.il/imgs/33616042.png)
+
 
 **shortest path distance:**
 
@@ -49,6 +54,26 @@ enter destination point (5 for example):
 answer:
 
 ![](http://www.up2me.co.il/imgs/66896380.png)
+
+
+**shortest path:**
+
+enter source point (1 for example):
+
+![](http://www.up2me.co.il/imgs/71725043.png)
+
+enter destination point (5 for example):
+
+![](http://www.up2me.co.il/imgs/29098843.png)
+
+answer:
+
+![](http://www.up2me.co.il/imgs/23151714.png)
+
+
+repaint path in green:
+
+![](http://www.up2me.co.il/imgs/63931958.png)
 
 
 
