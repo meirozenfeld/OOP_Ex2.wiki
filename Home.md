@@ -1,4 +1,4 @@
-#  **Welcome to my project!**
+> **Welcome to my project!**> 
 This project was written by  Rosenfeld Meir. This project is exercise 2 in object oriented course and he called "Maze of waze". The project is focused on graph and its possibilities (algorithms).
 
 **The main clases of the project are:**
