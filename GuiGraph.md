@@ -76,6 +76,22 @@ repaint path in green:
 ![](http://www.up2me.co.il/imgs/63931958.png)
 
 
+**tsp:**
+
+enter points:
+
+![](http://www.up2me.co.il/imgs/21125986.png)
+
+write stop to finish insert points:
+
+![](http://www.up2me.co.il/imgs/8166319.png)
+
+answer (to 1,4,5 points for example):
+
+![](http://www.up2me.co.il/imgs/909417.png)
+
+
+
 
 
 
