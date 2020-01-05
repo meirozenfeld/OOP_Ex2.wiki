@@ -34,6 +34,7 @@ cases:
 cases: 
 
 ~ no target vertex return null
+
 ~ 1 target vertex return this vertex
 
 * copy
